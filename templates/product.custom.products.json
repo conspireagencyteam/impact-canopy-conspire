@@ -881,7 +881,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>Order today: A design proof will be sent to you before production.&nbsp;</strong></p>",
+                "text": "<p>⬇ <strong>Order today: A design proof will be sent to you before production. </strong>⬇</p>",
                 "width": "100%",
                 "max_width": "wide",
                 "alignment": "center",
