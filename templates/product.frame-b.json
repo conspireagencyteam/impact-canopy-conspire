@@ -4630,7 +4630,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<ul><li>After your order is paid for standard production is 8-10 business days, then shipping</li><li>Shipping time will vary based on location </li><li>Package tracking is automatically sent when shipped</li><li>If you have an event date sooner than 14 days. Please communicate that with our team asap, we will try and make it happen</li></ul>",
+                        "text": "<ul><li>After your order is paid for standard production is 10-25 days, then shipping</li><li>Shipping time will vary based on location&nbsp;</li><li>Package tracking is automatically sent when shipped</li><li>If you have an event date sooner than 14 days. Please communicate that with our team asap, we will try and make it happen</li></ul>",
                         "width": "fit-content",
                         "max_width": "normal",
                         "alignment": "left",
@@ -10037,7 +10037,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>10-15 days vs 3-6 weeks from overseas</p>",
+                        "text": "<p>10-25 days vs 3-6 weeks from overseas</p>",
                         "width": "fit-content",
                         "max_width": "normal",
                         "alignment": "left",
