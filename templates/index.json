@@ -12,127 +12,6 @@
     "slideshow_bPX993": {
       "type": "slideshow",
       "blocks": {
-        "slide_igUFBy": {
-          "type": "_slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/BLACK-FRIDAY-CYBER-MONDAY-2026-HOME-PAGE-SLIDER-DESKTOP_acb95a51-b275-4a6d-8805-fb14b5b4c934.jpg",
-            "video_1": "shopify://files/videos/Impact-Canopy-Gatorade-2.mp4",
-            "image_1_mobile": "shopify://shop_images/BLACK-FRIDAY-CYBER-MONDAY-2026-HOME-PAGE-SLIDER-MOBILE_d654d664-a232-4e4b-b22d-703726bcc2d3.jpg",
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "gap": 12,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "toggle_overlay": false,
-            "overlay_style": "solid",
-            "overlay_color": "#00000063",
-            "overlay_gradient": "linear-gradient(195deg, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.6) 77%)",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0,
-            "use_mobile_padding": false,
-            "padding-block-start-mobile": 0,
-            "padding-block-end-mobile": 0,
-            "padding-inline-start-mobile": 0,
-            "padding-inline-end-mobile": 0
-          },
-          "blocks": {
-            "group_8NJapd": {
-              "type": "group",
-              "settings": {
-                "display": "all",
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "reverse_on_mobile": false,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "custom",
-                "custom_width": 60,
-                "width_tablet": "fill",
-                "custom_width_tablet": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 85,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": false,
-                "color_scheme": "scheme-6",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_style": "solid",
-                "overlay_color": "#00000026",
-                "overlay_gradient": "",
-                "link": "",
-                "open_in_new_tab": false,
-                "placeholder": "",
-                "padding-block-start": 48,
-                "padding-block-end": 48,
-                "padding-inline-start": 60,
-                "padding-inline-end": 60,
-                "use_mobile_padding": true,
-                "padding-block-start-mobile": 15,
-                "padding-block-end-mobile": 55,
-                "padding-inline-start-mobile": 15,
-                "padding-inline-end-mobile": 15,
-                "custom_class": ""
-              },
-              "blocks": {
-                "button_pbxW6R": {
-                  "type": "button",
-                  "settings": {
-                    "label": "SHOP BLACK FRIDAY CYBER MONDAY",
-                    "link": "shopify://pages/black-friday-cyber-monday26",
-                    "open_in_new_tab": false,
-                    "style_class": "button",
-                    "button_background_color": "#EE7625",
-                    "button_text_color": "#ffffff",
-                    "button_size": "default",
-                    "width": "fit-content",
-                    "custom_width": 100,
-                    "width_tablet": "fit-content",
-                    "custom_width_tablet": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100,
-                    "font_desktop": "default",
-                    "font_size_desktop": 16,
-                    "font_mobile": "default",
-                    "font_size_mobile": 14,
-                    "show_underline": false,
-                    "underline_thickness": 1,
-                    "underline_offset": 2,
-                    "icon": "none",
-                    "icon_size": 20,
-                    "icon_position": "left",
-                    "justify_space_between": false
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "button_pbxW6R"
-              ]
-            }
-          },
-          "block_order": [
-            "group_8NJapd"
-          ]
-        },
         "slide_U6TA7J": {
           "type": "_slide",
           "settings": {
@@ -1302,7 +1181,6 @@
         }
       },
       "block_order": [
-        "slide_igUFBy",
         "slide_U6TA7J",
         "slide_GBHpEA",
         "slide_L8UHpz",
