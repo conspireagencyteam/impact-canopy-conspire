@@ -891,7 +891,7 @@
                   "type": "text",
                   "static": true,
                   "settings": {
-                    "text": "<p>Accessories:</p>",
+                    "text": "<p>You Might Also Need:</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
